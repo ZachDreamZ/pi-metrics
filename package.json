@@ -1,0 +1,51 @@
+{
+  "name": "pi-metrics",
+  "version": "1.0.0",
+  "description": "Metrics collection, rollup, and export toolkit for pi.dev extensions — counters, gauges, histograms, timers, deterministic local aggregation, and JSON/Markdown/OpenMetrics output.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "pi-package",
+    "pi.dev",
+    "metrics",
+    "observability",
+    "openmetrics",
+    "prometheus",
+    "typescript"
+  ],
+  "author": "realvendex",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZachDreamZ/pi-metrics.git"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.0"
+  },
+  "pi": {
+    "extensions": [
+      "./dist/index.js"
+    ]
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
